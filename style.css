@@ -1,0 +1,55 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:white;
+    color:black;
+}
+header{
+    padding:16px;
+    text-align:center;
+}
+main{
+    max-width:700px;
+    margin:0 auto;
+    padding:16px;
+}
+label{
+    display:block;
+    margin-bottom:8px;
+}
+input[type="text"],textarea {
+    width:100%;
+    padding:8px;
+    border:1px solid #aaa;
+    border-radius:4px;
+    font-size:14px;
+    box-sizing:border-box;
+}
+textarea{
+    min-height:100px;
+}
+.buttons{
+    margin-top:12px;
+}
+button{
+    padding:8px 12px;
+    border:1px solid #888;
+    background:white;
+    color:black;
+    border-radius:4px;
+    cursor:pointer;
+}
+.note_list{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+.note_item{
+    border:1px solid #ccc;
+    padding:12px;
+    margin-bottom:12px;
+}
+.note_actions{
+    margin-top:8px;
+}
+

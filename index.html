@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Simple Notes web Application</h1>
+        <p>Write notes and keep them in your browser</p>
+    </header>
+    <main>
+        <section class="Adding_notes">
+            <form id="notes_form">
+                <input id="notes_id" type="hidden">
+                <label>
+                    Title
+                    <input id="title" type="text" >
+                </label>
+                <label>
+                    Note
+                    <textarea id="body"></textarea>
+                </label>
+            <div class="buttons">
+                <button id="save" class="primary" type="submit">Save</button>
+                <button id="cancel" class="secondary" type="button">Clear</button>
+                <button id="clear_all" class="danger" type="button">Delete All</button>
+            </div>
+            </form>
+        </section>
+        
+        <section class="Adding_notes">
+            <h1>List Of Notes</h1>
+            <ul id="notes_list" class="notes_list"></ul>
+        </section>
+
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
